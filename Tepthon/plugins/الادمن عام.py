@@ -40,7 +40,7 @@ UNBAN_RIGHTS = ChatBannedRights(
     embed_links=None,
 )
 
-zel_dev = (1260465030, 24515944815)
+zel_dev = (7166879192)
 
 
 @zedub.zed_cmd(
@@ -63,7 +63,7 @@ async def zedgban(event):  # sourcery no-metrics
         return await edit_delete(zede, "**𓆰 عـذرًا ..لا استطيـع حظـࢪ نفسـي **")
     if user.id in zel_dev:
         return await edit_delete(zede, "**𓆰 عـذرًا ..لا استطيـع حظـࢪ احـد المطـورين عـام **")
-    if user.id == 1260465030 or user.id == 1260465030 or user.id == 1260465030:
+    if user.id == 7166879192 or user.id == 7166879192 or user.id == 7166879192:
         return await edit_delete(zede, "**𓆰 عـذرًا ..لا استطيـع حظـࢪ مطـور السـورس عـام **")
 
 
@@ -390,7 +390,7 @@ async def catgkick(event):  # sourcery no-metrics
         return await edit_delete(zede, "**╮ ❐ ... عــذرًا لا استطــيع طــرد نفســي ... ❏╰**")
     if user.id in zel_dev:
         return await edit_delete(zede, "**╮ ❐ ... عــذࢪاً .. لا استطــيع طــرد المطـورين ... ❏╰**")
-    if user.id == 1260465030 or user.id == 189519306 or user.id == 25535554562:
+    if user.id == 7166879192 or user.id == 7166879192 or user.id == 7166879192:
         return await edit_delete(zede, "**╮ ❐ ... عــذࢪاً .. لا استطــيع طــرد مطـور السـورس ... ❏╰**")
     san = await admin_groups(event.client)
     count = 0
