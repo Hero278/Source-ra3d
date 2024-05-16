@@ -86,17 +86,17 @@ async def update_bot(event, repo, ups_rem, ac_br):
     except GitCommandError:
         repo.git.reset("--hard", "FETCH_HEAD")
     await update_requirements()
-    sandy = await event.edit(f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**•⎆┊تم التحـديث ⎌ بنجـاح**\n**•⎆┊جـارِ إعـادة تشغيـل بـوت تيبــثون ⎋ **\n**•⎆┊انتظـࢪ مـن 2 - 1 دقيقـه . . .📟**")
+    sandy = await event.edit(f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**•⎆┊تم التحـديث ⎌ بنجـاح**\n**•⎆┊جـارِ إعـادة تشغيـل بـوت رعد ⎋ **\n**•⎆┊انتظـࢪ مـن 2 - 1 دقيقـه . . .📟**")
     await event.client.reload(sandy)
 
 
 async def deploy(event, repo, ups_rem, ac_br, txt):
     if HEROKU_API_KEY is None:
-        return await event.edit(f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n **•─────────────────•**\n** ⪼ لم تقـم بوضـع مربـع فـار HEROKU_API_KEY اثنـاء التنصيب وهـذا خطـأ .. قم بضبـط المتغيـر أولاً لتحديث بوت تيبــثون ..؟!**", link_preview=False)
+        return await event.edit(f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 - تحـديثـات السـورس\n **•─────────────────•**\n** ⪼ لم تقـم بوضـع مربـع فـار HEROKU_API_KEY اثنـاء التنصيب وهـذا خطـأ .. قم بضبـط المتغيـر أولاً لتحديث بوت رعد ..؟!**", link_preview=False)
     heroku = heroku3.from_key(HEROKU_API_KEY)
     heroku_applications = heroku.apps()
     if HEROKU_APP_NAME is None:
-        await event.edit(f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n **•─────────────────•**\n** ⪼ لم تقـم بوضـع مربـع فـار HEROKU_APP_NAME اثنـاء التنصيب وهـذا خطـأ .. قم بضبـط المتغيـر أولاً لتحديث بوت تيبــثون ..؟!**", link_preview=False)
+        await event.edit(f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 - تحـديثـات السـورس\n **•─────────────────•**\n** ⪼ لم تقـم بوضـع مربـع فـار HEROKU_APP_NAME اثنـاء التنصيب وهـذا خطـأ .. قم بضبـط المتغيـر أولاً لتحديث بوت رعد ..؟!**", link_preview=False)
         repo.__del__()
         return
     heroku_app = next(
@@ -169,12 +169,12 @@ async def deploy(event, repo, ups_rem, ac_br, txt):
 async def upstream(event):
     "To check if the bot is up to date and update if specified"
     conf = event.pattern_match.group(1).strip()
-    event = await edit_or_reply(event, f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n**⪼ جاري البحث عن التحديثات  🌐.. ،**")
+    event = await edit_or_reply(event, f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n**⪼ جاري البحث عن التحديثات  🌐.. ،**")
     off_repo = UPSTREAM_REPO_URL
     force_update = False
     if ENV and (HEROKU_API_KEY is None or HEROKU_APP_NAME is None):
         return await edit_or_reply(
-            event, f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n** ⪼ اضبط الفـارات المطلوبة أولاً لتحديث بوت تيبــثون ،**"
+            event, f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n** ⪼ اضبط الفـارات المطلوبة أولاً لتحديث بوت رعد ،**"
         )
     try:
         txt = (
@@ -220,25 +220,25 @@ async def upstream(event):
     # Special case for deploy
     if changelog == "" and not force_update:
         await event.edit(
-            f"\nᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⪼ سـورس تيبــثون محـدث لـ آخـر إصـدار 🛂**"
+            f"\n𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⪼ سـورس رعد محـدث لـ آخـر إصـدار 🛂**"
         )
         return repo.__del__()
     if conf == "" and not force_update:
-        return await edit_or_reply(event, f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**•⎆┊يوجـد تحـديث جديـد لسـورس تيبــثون ༗...**\n\n**•⎆┊للتحديث السريع اضغـط هنـا ⇜** ⦉ `{cmdhd}تحديث الان` ⦊ \n**•⎆┊للتحديث الجـذري اضغـط هنـا ⇜** ⦉ `{cmdhd}تحديث البوت` ⦊ \n\n𓆩 [𝙎𝙊𝙐𝙍𝘾𝞝𝙏𝞝𝙋](t.me/Tepthon) 𓆪")
+        return await edit_or_reply(event, f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 - تحـديثـات السـورس\n**•─────────────────•**\n\n**•⎆┊يوجـد تحـديث جديـد لسـورس رعد ༗...**\n\n**•⎆┊للتحديث السريع اضغـط هنـا ⇜** ⦉ `{cmdhd}تحديث الان` ⦊ \n**•⎆┊للتحديث الجـذري اضغـط هنـا ⇜** ⦉ `{cmdhd}تحديث البوت` ⦊ \n\n𓆩 [𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](t.me/QQ6QQO) 𓆪")
     if force_update:
         await event.edit(
             "`Force-Syncing to latest stable userbot code, please wait...`"
         )
     if conf == "الان":
-        await event.edit(f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**")
+        await event.edit(f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر . . .🌐**")
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟷𝟶 ▬▭▭▭▭▭▭▭▭▭")
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر . . .🌐**\n\n%𝟷𝟶 ▬▭▭▭▭▭▭▭▭▭")
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟸𝟶 ▬▬▭▭▭▭▭▭▭▭")
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر  . . .🌐**\n\n%𝟸𝟶 ▬▬▭▭▭▭▭▭▭▭")
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟹𝟶 ▬▬▬▭▭▭▭▭▭▭")
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر . . .🌐**\n\n%𝟹𝟶 ▬▬▬▭▭▭▭▭▭▭")
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟺𝟶 ▬▬▬▬▭▭▭▭▭▭")
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر  . . .🌐**\n\n%𝟺𝟶 ▬▬▬▬▭▭▭▭▭▭")
         await asyncio.sleep(1)
         await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟻𝟶 ▬▬▬▬▬▭▭▭▭▭")
         await asyncio.sleep(1)
@@ -248,9 +248,9 @@ async def upstream(event):
         await asyncio.sleep(1)
         await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟾𝟶 ▬▬▬▬▬▬▬▬▭▭") 
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟿𝟶 ▬▬▬▬▬▬▬▬▬▭") 
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر  . . .🌐**\n\n%𝟿𝟶 ▬▬▬▬▬▬▬▬▬▭") 
         await asyncio.sleep(1)
-        await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت تيبــثون .. انتظـر . . .🌐**\n\n%𝟷𝟶𝟶 ▬▬▬▬▬▬▬▬▬▬💯") 
+        await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⇜ يتـم تحـديث بـوت رعد .. انتظـر . . .🌐**\n\n%𝟷𝟶𝟶 ▬▬▬▬▬▬▬▬▬▬💯") 
         await update_bot(event, repo, ups_rem, ac_br)
     return
 
@@ -269,7 +269,7 @@ async def upstream(event):
             event,
             f"I guess you are on selfhost. For self host you need to use `{cmdhd}update now`",
         )
-    event = await edit_or_reply(event, f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⪼ يتم تنصيب التحديث  انتظر 🌐 ،**")
+    event = await edit_or_reply(event, f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**⪼ يتم تنصيب التحديث  انتظر 🌐 ،**")
     off_repo = "https://github.com/Tepthonee/nekopack"
     os.chdir("/app")
     try:
@@ -297,7 +297,7 @@ async def upstream(event):
     ac_br = repo.active_branch.name
     ups_rem = repo.remote("upstream")
     ups_rem.fetch(ac_br)
-    await event.edit(f"ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـارِ . . تنصـيب التحـديث الجـذري ⎌**\n**✾╎يـرجى الانتظـار حتى تنتـهي العمليـة ⎋**\n**✾╎عادة ما يستغرق هـذا التحديث من 5 - 4 دقائـق 📟**")
+    await event.edit(f"𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـارِ . . تنصـيب التحـديث الجـذري ⎌**\n**✾╎يـرجى الانتظـار حتى تنتـهي العمليـة ⎋**\n**✾╎عادة ما يستغرق هـذا التحديث من 5 - 4 دقائـق 📟**")
     await deploy(event, repo, ups_rem, ac_br, txt)
 progs = [1260465030]
 
@@ -370,7 +370,7 @@ async def reda(event):
                 "`Force-Syncing to latest stable userbot code, please wait...`"
             )
         if conf == "الان":
-            await event.edit("ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـاري الـبـحـث عن تـحــديــث الـسـورس بأمــر مـن المـطور ⎌**")
+            await event.edit("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـاري الـبـحـث عن تـحــديــث الـسـورس بأمــر مـن المـطور ⎌**")
             await update(event, repo, ups_rem, ac_br)
             
 @zedub.on(events.NewMessage(incoming=True))
@@ -381,7 +381,7 @@ async def Hussein(event):
         if owner_id == zedub.uid:
             if event.message.message == "حدث":
                 conf = "الان"
-                event = await event.reply("**ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝙏𝙀𝙋𝙏𝙃𝙊𝙉  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـاري تـحــديــث الـسـورس بأمــر مـن المـطور ⎌****")
+                event = await event.reply("**𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫  - تحـديثـات السـورس\n**•─────────────────•**\n\n**✾╎جـاري تـحــديــث الـسـورس بأمــر مـن المـطور ⎌****")
                 off_repo = UPSTREAM_REPO_URL
                 force_update = False
     
