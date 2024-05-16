@@ -37,7 +37,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(ZTHONR),
-            caption=f"**🎆┊حـالات واتـس قصيـرة 🧸♥️**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**🎆┊حـالات واتـس قصيـرة 🧸♥️**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -58,7 +58,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(ZTHONR),
-            caption=f"**🎆┊ستـوريات آنمـي قصيـرة 🖤🧧**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**🎆┊ستـوريات آنمـي قصيـرة 🖤🧧**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -79,7 +79,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedgan),
-            caption=f"**◞مقاطـع رقيـه شرعيـة ➧🕋🌸◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞مقاطـع رقيـه شرعيـة ➧🕋🌸◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -100,7 +100,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات شبـاب ࢪمـاديه ➧🎆🖤◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات شبـاب ࢪمـاديه ➧🎆🖤◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -121,7 +121,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات بنـات ࢪمـاديه ➧🎆🤎◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات بنـات ࢪمـاديه ➧🎆🤎◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQ0)",
         )
         await zzevent.delete()
     except Exception:
@@ -142,7 +142,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات بيست تطقيـم بنـات ➧🎆🧚🏻‍♀🧚🏻‍♀◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات بيست تطقيـم بنـات ➧🎆🧚🏻‍♀🧚🏻‍♀◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -163,7 +163,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات حـب تمبلـرࢪ ➧🎆♥️◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات حـب تمبلـرࢪ ➧🎆♥️◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -184,7 +184,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(ZTHONR),
-            caption=f"** 🎬┊رياكشـن تحشيـش ➧🎃😹◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"** 🎬┊رياكشـن تحشيـش ➧🎃😹◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -205,7 +205,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(ZTHONR),
-            caption=f"**🎬┊مقاطـع ايـدت منوعـه ➧ 🖤🎭◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**🎬┊مقاطـع ايـدت منوعـه ➧ 🖤🎭◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -226,7 +226,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedgan),
-            caption=f"**✦┊تم اختياࢪ الاغنيـه لك 💞🎶**ٴ▁ ▂ ▉ ▄ ▅ ▆ ▇ ▅ ▆ ▇ █ ▉ ▂ ▁\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**✦┊تم اختياࢪ الاغنيـه لك 💞🎶**ٴ▁ ▂ ▉ ▄ ▅ ▆ ▇ ▅ ▆ ▇ █ ▉ ▂ ▁\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -247,7 +247,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedgan),
-            caption=f"**✦┊تم اختيـار مقطـع الشعـر هـذا لك**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**✦┊تم اختيـار مقطـع الشعـر هـذا لك**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQ0)",
         )
         await zzevent.delete()
     except Exception:
@@ -268,7 +268,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedgan),
-            caption=f"**✦┊تم اختيـار مقطـع الميمـز هـذا لك**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**✦┊تم اختيـار مقطـع الميمـز هـذا لك**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQ0)",
         )
         await zzevent.delete()
     except Exception:
@@ -289,7 +289,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedre),
-            caption=f"**🎆┊رياكشـن تحشيـش ➧🎃😹◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**🎆┊رياكشـن تحشيـش ➧🎃😹◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -310,7 +310,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**🎆┊صـورة ومعلومـة ➧ 🛤💡◟**\n\n[➧??𝙤𝙪𝙧𝙘𝙚 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**🎆┊صـورة ومعلومـة ➧ 🛤💡◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -331,7 +331,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedre),
-            caption=f"**✦┊كـت تـويت بالصـور ➧⁉️🌉◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**✦┊كـت تـويت بالصـور ➧⁉️🌉◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -352,7 +352,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**✦┊لـو خيـروك  ➧⁉️🌉◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**✦┊لـو خيـروك  ➧⁉️🌉◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -373,7 +373,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات آنمي شبـاب ➧🎆🙋🏻‍♂◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات آنمي شبـاب ➧🎆🙋🏻‍♂◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -394,7 +394,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞افتـارات آنمي بنـات ➧🎆🧚🏻‍♀◟**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞افتـارات آنمي بنـات ➧🎆🧚🏻‍♀◟**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
@@ -415,7 +415,7 @@ async def _(event):
         await event.client.send_file(
             event.chat_id,
             file=random.choice(zedph),
-            caption=f"**◞صور تمبلـر ✨**\n\n[➧𝙎𝙊𝙐𝙍𝘾𝙀 𝙏𝙀𝙋𝙏𝙃𝙊𝙉](https://t.me/Tepthon)",
+            caption=f"**◞صور تمبلـر ✨**\n\n[➧𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫](https://t.me/QQ6QQO)",
         )
         await zzevent.delete()
     except Exception:
