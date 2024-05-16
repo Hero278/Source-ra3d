@@ -34,7 +34,7 @@ async def _(event):
         sun_set_time = int(response_api["sys"]["sunset"]) + country_time_zone
         await edit_or_reply(
             event,
-            """ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗭𝗧𝗛𝗢𝗡 **- حـالة الطقـس** 🌐
+            """𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫**- حـالة الطقـس** 🌐
 **•─────────────────•**
 **🗺┊حالات الطقس لـ مدينـة** {}
 **🔅┊الحـرارة :** {}°С
