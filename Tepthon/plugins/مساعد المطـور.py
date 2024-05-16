@@ -21,7 +21,7 @@ LOGS = logging.getLogger(__name__)
 ZDEV = gvarstatus("sudoenable") or "true"
 
 ZelzalDV_cmd = (
-    "𓆩 [𝗦𝗼𝘂𝗿𝗰𝗲 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 - اوامــر المطـور المســاعد](t.me/Tepthon) 𓆪\n\n"
+    "𓆩 [𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 - اوامــر المطـور المســاعد](t.me/QQ6QQO) 𓆪\n\n"
     "**✾╎قائـمـه اوامـر رفـع المطـور المسـاعـد 🧑🏻‍💻✅ 🦾 :** \n"
     "**- اضغـط ع الامـر للنسـخ ثـم استخـدمهـا بالتـرتيـب** \n\n"
     "**⪼** `.رفع مطور` \n"
@@ -48,7 +48,7 @@ ZelzalDV_cmd = (
     "**- ايقـاف صلاحيـة التحكـم المعطـاه لـ امـر واحـد فقـط او عـدة اوامـر للمطـورين المرفـوعيـن ✓ .. مثـال (.ايقاف تحكم ايدي) او (.ايقاف تحكم ايدي فحص كتم)** \n\n"
     "**⪼** `.التحكم`  /  `.التحكم المعطل` \n"
     "**- لـ عـرض قائمـة بالاوامـر المسمـوحـة والغيـر مسمـوحـة للمطـوريـن التحكـم فيهـا 🛃🚷** \n\n"
-    "\n𓆩 [ 𝗠𝗢𝗛𝗔𝗠𝗠𝗔𝗗 - مطـور السـورس](t.me/PPF22) 𓆪"
+    "\n𓆩 [ رعد - مطـور السـورس](t.me/RA_RC) 𓆪"
 )
 
 
@@ -88,12 +88,12 @@ async def chat_blacklist(event):
         if gvarstatus("sudoenable") is not None:
             return await edit_delete(event, "**- وضـع المطــور فـي وضـع التفعيـل مسبقــاً ✓**")
         addgvar("sudoenable", "true")
-        return await edit_or_reply(event, "**✾╎تـم تفعـيل وضـع المطــور المسـاعـد .. بنجــاح✓**\n**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر  ▬▭ ...**")
+        return await edit_or_reply(event, "**✾╎تـم تفعـيل وضـع المطــور المسـاعـد .. بنجــاح✓**\n**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر  ▬▭ ...**")
     if input_str == "تعطيل":
         if gvarstatus("sudoenable") is None:
             return await edit_delete(event, "**- وضـع المطــور فـي وضـع التعطيـل مسبقــاً ✓**")
         delgvar("sudoenable")
-        return await edit_or_reply(event, "**✾╎تـم تعطيـل وضـع المطــور المسـاعـد .. بنجــاح✓**\n**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر  ▬▭ ...**")
+        return await edit_or_reply(event, "**✾╎تـم تعطيـل وضـع المطــور المسـاعـد .. بنجــاح✓**\n**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر  ▬▭ ...**")
 
 
 @zedub.zed_cmd(
@@ -138,7 +138,7 @@ async def add_sudo_user(event):
     sql.del_collection("sudousers_list")
     sql.add_collection("sudousers_list", sudousers, {})
     output = f"**✾╎تـم رفـع**  {mentionuser(userdata['chat_name'],userdata['chat_id'])}  **مطـور مسـاعـد معـك فـي البـوت 🧑🏻‍💻...**\n\n"
-    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر 2-1 دقيقـه ▬▭ ...**"
+    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر 2-1 دقيقـه ▬▭ ...**"
     msg = await edit_or_reply(event, output)
     await event.client.reload(msg)
 
@@ -169,7 +169,7 @@ async def _(event):
     sql.del_collection("sudousers_list")
     sql.add_collection("sudousers_list", sudousers, {})
     output = f"**✾╎تـم تنـزيـل**  {mentionuser(get_display_name(replied_user),replied_user.id)}  **مـن قـائمـة مطـورين البـوت 🧑🏻‍💻...**\n\n"
-    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر 2-1 دقيقـه ▬▭ ...**"
+    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر 2-1 دقيقـه ▬▭ ...**"
     msg = await edit_or_reply(event, output)
     await event.client.reload(msg)
 
@@ -193,7 +193,7 @@ async def _(event):
         return await edit_delete(
             event, "**•❐• لا يـوجـد هنـاك مطـورين في قائمــة مـطـورين البــوت الخـاص بـك الى الان**"
         )
-    result = "**•❐• قائمــة مـطـورين البــوت الخـاص بـك مـن 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 :**\n\n"
+    result = "**•❐• قائمــة مـطـورين البــوت الخـاص بـك مـن 𝑹𝑨3𝑫 :**\n\n"
     for chat in sudochats:
         result += f"**🧑🏻‍💻╎المطــور :** {mentionuser(sudousers[str(chat)]['chat_name'],sudousers[str(chat)]['chat_id'])}\n\n"
         result += f"**- تـم رفعـه بتـاريـخ :** {sudousers[str(chat)]['date']}\n\n"
@@ -204,7 +204,7 @@ async def _(event):
 async def _(event):
     await clear_sudo_list()
     output = f"**✾╎تـم حـذف المطورين .. بنجـاح 🗑**\n"
-    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر 2-1 دقيقـه ▬▭ ...**"
+    output += "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر 2-1 دقيقـه ▬▭ ...**"
     msg = await edit_or_reply(event, output)
     await event.client.reload(msg)
 
@@ -297,7 +297,7 @@ async def _(event):  # sourcery no-metrics
         sqllist.add_to_list("sudo_enabled_cmds", cmd)
     result = f"**✾╎تـم تفعيـل التحكـم الكـامل لـ**  `{len(loadcmds)}` **امـر 🧑🏻‍💻✅**\n"
     output = (
-        result + "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر 2-1 دقيقـه ▬▭ ...**\n"
+        result + "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر 2-1 دقيقـه ▬▭ ...**\n"
     )
     if errors != "":
         output += "\n**- خطــأ :**\n" + errors
@@ -392,7 +392,7 @@ async def _(event):  # sourcery no-metrics
             sqllist.rm_from_list("sudo_enabled_cmds", cmd)
     result = f"**✾╎تـم تعطيـل التحكـم الكـامل لـ**  `{count}` **امـر 🧑🏻‍💻✅**\n"
     output = (
-        result + "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝗧𝗲𝗽𝘁𝗵𝗼𝗻 انتظـر 2-1 دقيقـه ▬▭ ...**\n"
+        result + "**✾╎يتم الان اعـادة تشغيـل بـوت تيبثـون 𝑹𝑨3𝑫 انتظـر 2-1 دقيقـه ▬▭ ...**\n"
     )
     if errors != "":
         output += "\n**- خطــأ :**\n" + errors
