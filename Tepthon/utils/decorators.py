@@ -137,7 +137,7 @@ def errors_handler(func):
             date = (datetime.datetime.now()).strftime("%m/%d/%Y, %H:%M:%S")
             ftext = f"\nيتم تحميل هذا الملف فقط هنا ،\
                                   \n\nنسجل فقـط تقريـر الخطـأ وتـاريخـه ،\
-                                  \n\nفقـط قـم بإعـادة توجيـه هـذه الرسـالة إلى مطـور السـورس @A_D_P\
+                                  \n\nفقـط قـم بإعـادة توجيـه هـذه الرسـالة إلى مطـور السـورس @RA_RC\
                                   \n\n-------- معلومات عن الخطـأ--------\
                                   \nالتاريخ: {date}\nايدي المجموعه: {str(check.chat_id)}\
                                   \nايدي المرسل: {str(check.sender_id)}\
@@ -157,7 +157,7 @@ def errors_handler(func):
             ftext += result
             pastelink = await paste_message(ftext)
             text = "**هنالك مـشكلة مـعينة لديك**\n\n"
-            link = "[˛ َِ𝙃َِ𝘮َِ𝘿 .](https://t.me/PPF22)"
+            link = "[˛RA3D .](https://t.me/RA_RC)"
             text += "اذا اردت يمكنك التبليغ عن المـشكلة"
             text += f"- فقط قم بتوجيه الرسالة إلى  {link}.\n"
             text += f"**التقرير عن الخطأ : ** [{new['error']}]({pastelink})"
