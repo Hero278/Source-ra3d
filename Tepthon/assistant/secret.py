@@ -29,7 +29,7 @@ async def on_plug_in_callback_query_handler(event):
             else:
                 reply_pop_up_alert = "هذي الهمسة مو لك يا حلو 🤍"
         except KeyError:
-            reply_pop_up_alert = "- عذرًا .. هذه الرسـالة لم تعد موجودة في سيـرفرات تيبثون"
+            reply_pop_up_alert = "- عذرًا .. هذه الرسـالة لم تعد موجودة في سيـرفرات رعد"
     else:
-        reply_pop_up_alert = "- عذرًا .. هذه الرسـالة لم تعد موجودة في سيـرفرات تيبثون"
+        reply_pop_up_alert = "- عذرًا .. هذه الرسـالة لم تعد موجودة في سيـرفرات رعد"
     await event.answer(reply_pop_up_alert, cache_time=0, alert=True)
