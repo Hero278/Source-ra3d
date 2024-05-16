@@ -107,13 +107,13 @@ async def bot_start(event):
             start_msg = f"**❈╎مرحبًا بـك عزيـزي  {mention} **\
                         \n**❈╎انـا {my_mention}' **\
                         \n**❈╎ يمكنك التواصل مع مالك البوت فقط قم بـ إرسـال رسالتك .**\
-                        \n\n**❈╎البـوت خـاص بسـورس :** [𝗧𝗘𝗣𝗧𝗛𝗢𝗡 𓅛](https://t.me/Tepthon)"
+                        \n\n**❈╎البـوت خـاص بسـورس :** [𝑹𝑨3𝑫](https://t.me/QQ6QQO)"
         buttons = [
             (
-                Button.url("قنـاة السـورس", "https://t.me/Tepthon"),
+                Button.url("قنـاة السـورس", "https://t.me/QQ6QQO"),
                 Button.url(
                     "مطـور السـورس",
-                    "https://t.me/PPF22",
+                    "https://t.me/RA_RC",
                 ),
             )
         ]
