@@ -129,7 +129,7 @@ async def do_pm_permit_action(event, chat):  # sourcery no-metrics
             remwarns=remwarns,
         )
     elif gvarstatus("pmmenu") is None:
-        USER_BOT_NO_WARN = f"""ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗧𝗘𝗣𝗧𝗛𝗢𝗡  **- الـرد التلقـائي 〽️**
+        USER_BOT_NO_WARN = f"""𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 **- الـرد التلقـائي 〽️**
 **•─────────────────•**
 
 ❞ **مرحبًـا**  {mention} ❝
@@ -140,7 +140,7 @@ async def do_pm_permit_action(event, chat):  # sourcery no-metrics
 
 **⤶ فقط قل سبب مجيئك وانتظـر الـرد ⏳**"""
     else:
-        USER_BOT_NO_WARN = f"""ᯓ 𝗦𝗢𝗨𝗥𝗖𝗘 𝗧𝗘𝗣𝗧𝗛𝗢𝗡  **- الـرد التلقـائي 〽️**
+        USER_BOT_NO_WARN = f"""𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫 **- الـرد التلقـائي 〽️**
 **•─────────────────•**
 
 ❞ **مرحبــًا**  {mention} ❝
@@ -417,7 +417,7 @@ async def on_new_private_message(event):
     if gvarstatus("pmpermit") is None:
         return
     chat = await event.get_chat()
-    zel_dev = (5212730982, 625826262)
+    zel_dev = (6566139979, 6566139979)
     if chat.bot or chat.verified:
         return
     if pmpermit_sql.is_approved(chat.id):
@@ -436,7 +436,7 @@ async def on_new_private_message(event):
                 chat.id, get_display_name(chat), start_date, chat.username, reason
             )
         return await event.client.send_message(chat, "**احد المطورين هنـا اننـي محظـوظ لقدومـك الـي 🙈♥️**")
-    if event.chat_id == 1260465030 or event.chat_id == 1895219306 or event.chat_id == 2736875325 or event.chat_id == 4272727289:
+    if event.chat_id == 7166879192 or event.chat_id == 7166879192 or event.chat_id == 7166879192 or event.chat_id == 7166879192:
         reason = "**انـه مطـور السـورس 🥳♥️**"
         try:
             PM_WARNS = sql.get_collection("pmwarns").json
@@ -1019,5 +1019,5 @@ async def approve_p_m(event):
         event,
         APPROVED_PMs,
         file_name="قائمـة الحمايـة.txt",
-        caption="**- ️قائمـة المسمـوح لهـم ( المقبوليـن )**\n\n**- سـورس زدثــون** 𝙕𝙏𝙝𝙤𝙣 ",
+        caption="**- ️قائمـة المسمـوح لهـم ( المقبوليـن )**\n\n**- سـورس رعد**  ",
     )
