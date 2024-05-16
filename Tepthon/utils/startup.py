@@ -161,9 +161,9 @@ async def startupmessage():
 
                 "https://telegra.ph/file/b920419da499a55479a15.jpg",
                 
-                caption="**•⎆┊تـم بـدء تشغـيل سـورس تيبثـون الخاص بك .. بنجاح 🧸♥️**",
+                caption="**•⎆┊تـم بـدء تشغـيل سـورس رعد الخاص بك .. بنجاح 🧸♥️**",
                 
-                buttons=[(Button.url("𝐬𝐨𝐮𝐫𝐜𝐞 𝐭𝐞𝐩𝐭𝐡𝐨𝐧", "https://t.me/Tepthon"),)],
+                buttons=[(Button.url("𝑺𝑶𝑼𝑹𝑪𝑬 𝑹𝑨3𝑫", "https://t.me/QQ6QQO"),)],
                 
             )
 
@@ -307,7 +307,7 @@ async def mybot():
 
             await asyncio.sleep(1)
 
-            await bot.send_message("@BotFather", f"•⎆┊انـا البــوت المسـاعـد الخــاص بـ {zel_zal} \n•⎆┊بـواسطـتـي يمكـنك التواصــل مـع مـالكـي 🧸♥️\n•⎆┊قنـاة السـورس 🌐 @Tepthon 🌐")
+            await bot.send_message("@BotFather", f"•⎆┊انـا البــوت المسـاعـد الخــاص بـ {zel_zal} \n•⎆┊بـواسطـتـي يمكـنك التواصــل مـع مـالكـي 🧸♥️\n•⎆┊قنـاة السـورس 🌐 @QQ6QQO 🌐")
 
         except Exception as e:
 
@@ -367,7 +367,7 @@ async def add_bot_to_logger_group(chat_id):
 
 
 
-Tepthon = {"@Tepthon", "@Tepthone1", "@Tws_Tepthon", "@P17_12", "@Tepthon_Help"}
+Tepthon = {"@QQ6QQO"}
 async def saves():
 
    for Cat in Tepthon:
