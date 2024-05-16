@@ -27,9 +27,9 @@ async def _(event):
     type_of_group = event.pattern_match.group(1)
     group_name = event.pattern_match.group(2)
     if type_of_group == "قناة":
-        descript = "**𓆰 هـذه القنـاة تم إنشائها بواسطـة .. تيبـثـون™**"
+        descript = "**𓆰 هـذه القنـاة تم إنشائها بواسطـة .. رعد™**"
     else:
-        descript = "**𓆰 هـذا الـمـجمـوعـة تم إنشائها بواسطـة .. تيبـثـون™**"
+        descript = "**𓆰 هـذا الـمـجمـوعـة تم إنشائها بواسطـة .. رعد™**"
     if type_of_group == "مجموعة":
         try:
             result = await event.client(
